@@ -39,6 +39,7 @@ optdepends=(
   'vulkan-icd-loader: render the panel with Vulkan instead of OpenGL'
   'alsa-utils: notification chime via aplay'
   'libpulse: notification chime via paplay'
+  'bluez: battery of Bluetooth mice'
 )
 provides=("${_pkgname}")
 conflicts=("${_pkgname}")
@@ -56,7 +57,7 @@ source=(
 noextract=("node-hid-${_nodehid}.tgz")
 sha256sums=('7cbff6d60db83e2c2752a7ef1b0f661e8768adce8740a3d573ead300706a8358'
             '9eeb9ed4c885c9d03b1f33f8464554cf37d7bceff4c6f3dee4e1efa3d53bb572'
-            'c47af4ad0adf9cf99a644b5d25202d70d0d1b291b8c2029b79a194ee9cf5a0f1'
+            '68eb7cb99390f3a5eba598a2cd52d184421114154ce407f3ce0935013773838c'
             '0c2d21427ef804794eb32690dc5e71532d651905ebb7a95730336ae2d33baf84'
             '23916ff2940e03188a34a613e343fc43aaf0067ebb82265ba5d8b46ae2466e82'
             'a6a4700d773e6f9944cad708642864478cd29a7abd42f83d4a1c7125c562fa80')

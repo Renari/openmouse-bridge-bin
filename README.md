@@ -78,3 +78,8 @@ To package a specific tag, run the update workflow manually and enter it in the
   appears when a mouse cannot be opened, and would write
   `/etc/udev/rules.d/69-openmouse-bridge.rules`, which overrides this package's
   rule. `uinput` is loaded at boot via `/usr/lib/modules-load.d/openmouse-bridge.conf`.
+  A third rule grants the same user the `/dev/input/event*` nodes of Logitech USB
+  devices with a mouse interface, so Bridge can grab macro trigger keys and pass
+  the rest on through a virtual keyboard. On a Unifying or Bolt receiver that
+  includes any keyboard paired with it, which means programs the seat user runs
+  can read that keyboard's keystrokes directly, bypassing the compositor.
