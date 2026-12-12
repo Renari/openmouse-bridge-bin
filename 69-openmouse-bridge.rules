@@ -6,3 +6,4 @@
 # and side buttons through a virtual keyboard and mouse.
 SUBSYSTEM=="hidraw", SUBSYSTEMS=="usb", PROGRAM="/bin/sh /usr/lib/udev/openmouse-bridge-is-mouse %S%p", TAG+="uaccess"
 KERNEL=="uinput", MODE="0660", TAG+="uaccess", OPTIONS+="static_node=uinput"
+SUBSYSTEM=="input", KERNEL=="event*", ATTRS{idVendor}=="046d", PROGRAM="/bin/sh /usr/lib/udev/openmouse-bridge-is-mouse %S%p", TAG+="uaccess"
